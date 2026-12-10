@@ -1,0 +1,5 @@
+{
+  "name": "Fair Share",
+  "description": "Split a restaurant bill between friends, tip included.",
+  "requestFramePermissions": []
+}
